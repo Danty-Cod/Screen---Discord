@@ -1,0 +1,34 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #111318; color: #e6e8ee; padding: 22px; user-select: none; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.logo { font-size: 22px; font-weight: 700; }
+.logo span { color: #5865f2; }
+.badge { font-size: 12px; padding: 5px 12px; border-radius: 20px; font-weight: 600; }
+.badge.off { background: #2a2d36; color: #9aa0ad; }
+.badge.on { background: #1f3d2c; color: #3ddc84; }
+.badge.busy { background: #3d3520; color: #f0b232; }
+section { margin-bottom: 18px; }
+label { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: #8b90a0; margin-bottom: 8px; }
+select { width: 100%; padding: 11px 12px; background: #1b1e26; color: #e6e8ee; border: 1px solid #2c303b; border-radius: 10px; font-size: 14px; outline: none; }
+.row { display: flex; justify-content: space-between; align-items: center; }
+.row label { margin-bottom: 0; }
+.tools { display: flex; gap: 6px; }
+button { font-family: inherit; cursor: pointer; border: none; }
+.ghost { background: #1b1e26; color: #b8bdcc; border: 1px solid #2c303b; padding: 6px 10px; border-radius: 8px; font-size: 12px; }
+.ghost:hover { border-color: #5865f2; color: #fff; }
+#profiles { list-style: none; margin-top: 10px; max-height: 190px; overflow-y: auto; }
+#profiles li { display: flex; justify-content: space-between; align-items: center; padding: 11px 12px; background: #1b1e26; border: 1px solid #2c303b; border-radius: 10px; margin-bottom: 6px; cursor: pointer; }
+#profiles li.sel { border-color: #5865f2; background: #1e2235; }
+#profiles li small { color: #7a7f8e; font-size: 11px; }
+#profiles li .del { background: none; color: #7a7f8e; font-size: 16px; padding: 0 4px; }
+#profiles li .del:hover { color: #ed4245; }
+#profiles .empty { cursor: default; color: #7a7f8e; font-size: 13px; justify-content: center; }
+.power { width: 100%; padding: 15px; border-radius: 12px; font-size: 16px; font-weight: 700; background: #5865f2; color: #fff; margin: 4px 0 18px; }
+.power:hover { background: #4752c4; }
+.power.on { background: #ed4245; }
+.power.on:hover { background: #c03537; }
+.power:disabled { background: #3a3e4b; color: #8b90a0; cursor: default; }
+.info { background: #1b1e26; border: 1px solid #2c303b; border-radius: 12px; padding: 12px 14px; }
+.info div { display: flex; justify-content: space-between; padding: 5px 0; font-size: 13px; }
+.info span { color: #8b90a0; }
+#msg { margin-top: 12px; font-size: 12px; color: #ed4245; min-height: 16px; white-space: pre-wrap; }

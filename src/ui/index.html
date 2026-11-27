@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <title>Discord VPN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Discord <span>VPN</span></div>
+    <div id="badge" class="badge off">Desligado</div>
+  </header>
+
+  <section>
+    <label>Aplicativo</label>
+    <select id="app"></select>
+  </section>
+
+  <section>
+    <div class="row">
+      <label>Região</label>
+      <div class="tools">
+        <button id="proton" class="ghost">Proton grátis</button>
+        <button id="import" class="ghost">+ Importar</button>
+      </div>
+    </div>
+    <ul id="profiles"></ul>
+  </section>
+
+  <button id="toggle" class="power">Conectar</button>
+
+  <section class="info">
+    <div><span>IP de saída</span><b id="ip">-</b></div>
+    <div><span>Local</span><b id="where">-</b></div>
+    <div><span>Servidor</span><b id="org">-</b></div>
+  </section>
+
+  <div id="msg"></div>
+  <script src="renderer.js"></script>
+</body>
+</html>
